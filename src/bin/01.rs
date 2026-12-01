@@ -1,4 +1,5 @@
 use itertools::Itertools;
+use std::cmp;
 use std::collections::HashMap;
 
 advent_of_code::solution!(1);
@@ -18,7 +19,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 
     let answer = count
         .iter()
-        .sorted_by(|a, b| b.1.cmp(a.1)) // Sort by most frequently occurring
+        .sorted_by_key(|a| cmp::Reverse(a.1)) // Sort by most frequently occurring
         .get(0..3) // Get the first 3 results
         .map(|r| r.0) // Drop the count field
         .product::<u64>(); // And then multiply :)
@@ -41,7 +42,7 @@ pub fn part_two(input: &str) -> Option<u64> {
 
     let answer = count
         .iter()
-        .sorted_by(|a, b| a.1.cmp(b.1)) // Sort by least frequently occurring
+        .sorted_by_key(|a| a.1) // Sort by least frequently occurring
         .get(0..3) // Get the first 3 results
         .map(|r| r.0) // Drop the count field
         .product::<u64>(); // And then multiply :)
