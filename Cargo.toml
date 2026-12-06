@@ -19,6 +19,9 @@ dhat-heap = ["dhat"]
 today = ["chrono"]
 test_lib = []
 
+[dev-dependencies]
+test-case = "3.4.1"
+
 [dependencies]
 # Template dependencies
 chrono = { version = "0.4.38", optional = true }

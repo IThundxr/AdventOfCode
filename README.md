@@ -13,7 +13,8 @@
 
 | Day | Part 1 | Part 2 |
 | :---: | :---: | :---:  |
-| [Day 1](./src/bin/01.rs) | `58.6µs` | `58.3µs` |
+| [Day 1](./src/bin/01.rs) | `78.1µs` | `77.9µs` |
+| [Day 2](./src/bin/02.rs) | `19.7µs` | `97.1µs` |
 
-**Total: 0.12ms**
+**Total: 0.27ms**
 <!--- benchmarking table --->
